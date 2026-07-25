@@ -1,0 +1,19 @@
+# Arduino IDE / arduino-cli build artifacts
+build/
+*.hex
+*.elf
+*.bin
+*.eep
+
+# PlatformIO
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# OS cruft
+.DS_Store
+Thumbs.db
+
+# Editor/IDE
+.vscode/
+*.swp
